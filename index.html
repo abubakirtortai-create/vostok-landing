@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html data-b="vostok" data-l="kk" lang="kk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Vostok Shop: түрік және корей витаминдері</title>
+<meta content="Түрік және корей витаминдері. Астана мен Алматыда 4 дүкен, бүкіл Қазақстанға жеткізу." name="description"/>
+<script>
+/* Язык ставится до отрисовки: ?l=ru */
+(function(){var q=new URLSearchParams(location.search),d=document.documentElement;
+if(q.get('l')==='ru'){d.dataset.l='ru';d.lang='ru'}})();
+</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--ink:#1d1522;--mute:#635a69;--line:#e4dde6;--wa:#14783f;--sun:#ffd32a}
+[data-b=vostok]{--brand:#0f5a41;--deep:#0a3d2c;--tint:#eef6f1}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 16px/1.5 Geologica,system-ui,sans-serif;color:var(--ink);background:#fff;padding-bottom:88px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+[data-l=kk] .r,[data-l=ru] .k{display:none!important}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.12;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(31px,8.6vw,58px);letter-spacing:-.025em}
+h2{font-weight:800;font-size:clamp(25px,6.2vw,38px);letter-spacing:-.02em}
+section{padding:52px 0}
+
+/* первый экран */
+.hero{background:var(--brand);color:#fff;overflow:hidden;padding:0}
+.top{display:flex;align-items:center;gap:10px;padding-top:12px}
+.lang{margin-left:auto;min-width:52px;min-height:44px;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.hg{display:grid}
+.ht{padding-top:26px}
+.ht p{margin-top:14px;font-size:17px;max-width:34em}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:16px}
+.price b{font-size:34px;font-weight:800;color:var(--sun);letter-spacing:-.02em;white-space:nowrap}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 24px;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none;text-align:center}
+.sun{background:var(--sun);color:var(--ink)}
+.ghost{box-shadow:inset 0 0 0 2px rgba(255,255,255,.65)}
+.wa{background:var(--wa);color:#fff}
+.pic{margin:18px -18px 0}
+.shelf{display:flex;justify-content:center;align-items:flex-end;margin:0 auto;max-width:520px}
+.shelf img{width:42%;margin:-14% -5% 0}
+.shelf img:nth-child(2){width:50%;z-index:1}
+
+/* факты */
+.facts{background:var(--deep);color:#fff;padding:20px 0}
+.facts ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.facts b{display:block;font-size:17px}
+.facts li{font-size:14px;line-height:1.4}
+
+/* заказ */
+.lead{color:var(--mute);margin-top:8px;max-width:46em}
+.og{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:24px}
+.gh{font-size:19px;font-weight:600;margin:0 0 12px}
+.og>*{min-width:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid+.gh{margin-top:32px}
+.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.card.on{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card.cut img{object-fit:contain;background:#f1f4f0}
+.cb{padding:12px;display:flex;flex-direction:column;flex:1}
+.cb h3{font-size:16px;font-weight:600;line-height:1.25}
+.cb p{font-size:13px;line-height:1.4;color:var(--mute);margin:4px 0 10px}
+.cb strong{margin-top:auto;font-size:18px;font-weight:800}
+.cb strong.ask{font-size:15px;font-weight:600}
+.qty{display:flex;align-items:center;justify-content:space-between;margin-top:10px;background:var(--tint);border-radius:10px}
+.qty button{width:44px;height:44px;font-size:22px;font-weight:600;color:var(--deep)}
+.qty output{font-weight:600}
+.panel{background:var(--tint);border-radius:18px;padding:22px 18px;align-self:start}
+.panel h3{font-size:21px;font-weight:800}
+#lines{list-style:none;padding:0;margin:14px 0}
+#lines li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+#lines li span+span{white-space:nowrap;font-weight:600}
+.ct{font-weight:600;margin:18px 0 8px}
+.city{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.city button{min-height:62px;padding:6px 4px;border-radius:10px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:15px;line-height:1.25}
+.city small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.city button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.city [aria-pressed=true] small{color:#fff}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:18px 0 12px;font-weight:600}
+.sum b{font-size:26px;line-height:1.2;font-weight:800;text-align:right}
+.sum b.long{font-size:18px}
+.panel .btn{width:100%}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+
+/* почему */
+.why{background:var(--tint)}
+.wg{display:grid;gap:26px;margin-top:24px}
+.wg h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.wg p{color:var(--mute)}
+.wide{width:100%;border-radius:16px;margin-top:28px;max-height:300px;object-fit:cover}
+
+.rev{display:grid;gap:14px;margin-top:22px}
+.rev figure{border:1px solid var(--line);border-radius:14px;padding:20px}
+.rev blockquote{font-size:17px}
+.rev figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
+.shops{list-style:none;padding:0;margin-top:18px;border-top:1px solid var(--line)}
+.shops li{border-bottom:1px solid var(--line)}
+.shops a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;text-decoration:none}
+.shops b{font-weight:600}
+.shops span{font-size:14px;color:var(--mute)}
+.shops u{font-size:14px;color:var(--brand);text-underline-offset:3px;grid-row:1/3;grid-column:2;align-self:center}
+details{border-bottom:1px solid var(--line)}
+summary{padding:16px 0;font-weight:600;font-size:17px;cursor:pointer}
+details p{padding:0 0 18px;color:var(--mute);max-width:46em}
+.end{background:var(--brand);color:#fff}
+.end p{margin:12px 0 20px;max-width:36em}
+footer{padding:24px 0 30px;font-size:14px;color:var(--mute)}
+footer p+p{margin-top:8px}
+
+.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s;z-index:5}
+.bar.show{transform:none;visibility:visible}
+.bar div{flex:1;font-size:14px;line-height:1.3;min-width:0}
+.bar b{display:block;font-size:19px;font-weight:800;white-space:nowrap}
+.bar .btn{min-height:50px;padding:8px 18px;font-size:16px}
+
+@media(max-width:520px){.cta .btn{width:100%}}
+@media(min-width:900px){
+ body{padding-bottom:0}
+ section{padding:76px 0}
+ .hg{grid-template-columns:1.05fr 1fr;align-items:center;gap:36px;min-height:540px}
+ .ht{padding:36px 0 56px}
+ .pic{margin:0;align-self:end}
+ .shelf{max-width:none}
+ .shelf img{width:52%;margin:-10% -9% 0}
+ .shelf img:nth-child(2){width:66%}
+ .facts ul{grid-template-columns:repeat(4,1fr)}
+ .og{grid-template-columns:minmax(0,1fr) 360px;gap:36px}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .panel{position:sticky;top:20px;padding:24px}
+ .wg,.rev{grid-template-columns:repeat(3,1fr)}
+ .bar{display:none}
+}
+@media(min-width:900px) and (max-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar{transition:none}}
+
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips button{min-height:46px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);font-weight:600;font-size:15px;background:#fff}
+.chips button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chips small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.chips [aria-pressed=true] small{color:#fff}
+.card[hidden]{display:none}
+</style>
+</head>
+<body>
+<header class="hero" id="hero"><div class="w">
+<div class="top">
+<span class="logo">Vostok Shop</span>
+<button class="lang" id="lang" type="button"><span class="k" lang="ru">Рус</span><span class="r" lang="kk">Қаз</span></button>
+</div>
+<div class="hg">
+<div class="ht">
+
+
+<h1><span class="k">Түрік және корей витаминдері. Алдымен кеңес</span><span class="r">Турецкие и корейские витамины. Сначала совет</span></h1>
+<div class="price" id="vsprice"><b>8 100 ₸</b><span>Keratin Formula</span></div>
+<p><span class="k">Кеңесші не керегін сұрап, бір қораптан бастауды ұсынады. Бүкіл жиынтықты міндеттемейміз.</span><span class="r">Консультант спросит, что вам нужно, и предложит начать с одной упаковки. Набор не навязываем.</span></p>
+
+<div class="cta">
+<a class="btn sun" href="#order"><span class="k">Витамин таңдау</span><span class="r">Выбрать витамины</span></a>
+<a class="btn ghost" data-ask="hero" rel="noopener" target="_blank"><span class="k">WhatsApp-та сұрау</span><span class="r">Спросить в WhatsApp</span></a>
+</div>
+</div>
+<div class="pic">
+
+<div class="shelf">
+<img alt="Nutraxin Keratin Formula" height="700" loading="lazy" src="img/keratin.webp" width="560"/>
+<img alt="Shiffa Home Omega-3" height="700" id="vshero" loading="lazy" src="img/omega.webp" width="560"/>
+<img alt="Orzax D3K2" height="700" loading="lazy" src="img/d3k2-drops.webp" width="560"/>
+</div>
+</div>
+</div>
+</div></header>
+<div class="facts"><div class="w"><ul>
+
+<li><b><span class="k">4 дүкен</span><span class="r">4 магазина</span></b><span class="k">Астана мен Алматыда</span><span class="r">в Астане и Алматы</span></li>
+<li><b>Курьер</b><span class="k">Астана мен Алматыда тапсырыс күні</span><span class="r">по Астане и Алматы в день заказа</span></li>
+<li><b><span class="k">Пошта 1 500 ₸</span><span class="r">Почта 1 500 ₸</span></b><span class="k">бүкіл Қазақстанға, трек-нөмірмен</span><span class="r">по всему Казахстану, с трек-номером</span></li>
+<li><b>Kaspi</b><span class="k">алдымен сөйлесеміз, кейін төлейсіз</span><span class="r">сначала поговорим, потом оплата</span></li>
+</ul></div></div>
+<section id="order"><div class="w">
+<h2><span class="k">Тапсырысты жинаңыз</span><span class="r">Соберите заказ</span></h2>
+<p class="lead"><span class="k">Санын белгілеңіз. WhatsApp-та дайын хабарлама ашылады, оны тек жіберу қалады.</span><span class="r">Отметьте количество. В WhatsApp откроется готовое сообщение, останется только отправить.</span></p>
+<div class="og">
+<div><div class="chips" id="chips"></div><div id="shop"></div></div>
+<aside class="panel">
+<h3><span class="k">Сіздің тапсырысыңыз</span><span class="r">Ваш заказ</span></h3>
+<ul aria-live="polite" id="lines"></ul>
+<p class="ct"><span class="k">Қай қаладасыз?</span><span class="r">Ваш город?</span></p>
+<div class="city">
+<button data-city="astana" type="button">Астана<small><span class="k">тапсырыс күні</span><span class="r">в день заказа</span></small></button>
+<button data-city="almaty" type="button">Алматы<small><span class="k">тапсырыс күні</span><span class="r">в день заказа</span></small></button>
+<button data-city="other" type="button"><span class="k">Басқа</span><span class="r">Другой</span><small><span class="k">пошта</span><span class="r">почта</span> 1 500 ₸</small></button>
+</div>
+<div class="sum"><span class="k">Сомасы</span><span class="r">Сумма</span><b id="sum"></b></div>
+<a class="btn wa" data-order="" rel="noopener" target="_blank"><span class="k">WhatsApp-қа жіберу</span><span class="r">Отправить в WhatsApp</span></a>
+<p class="note"><span class="k">Менеджер бар-жоғын және бағасын нақтылап, Kaspi шотын жібереді. Жұма сайын −10 %, шартын менеджер айтады.</span><span class="r">Менеджер уточнит наличие и цену и пришлёт счёт Kaspi. По пятницам −10 %, условия подскажет менеджер.</span></p>
+</aside>
+</div>
+</div></section>
+<section class="why"><div class="w">
+
+
+<h2><span class="k">Неге бізден алады</span><span class="r">Почему покупают у нас</span></h2>
+<div class="wg">
+<div><h3><span class="k">Түпнұсқа брендтер</span><span class="r">Оригинальные бренды</span></h3><p>Orzax, Nutraxin, Swiss Bork, Altun Deva.</p></div>
+<div><h3><span class="k">Халал</span><span class="r">Халяль</span></h3><p><span class="k">Көп тауардың қаптамасында Halal белгісі бар. Нақты тауардың сертификатын WhatsApp-та көрсетеміз.</span><span class="r">На упаковке большинства товаров есть знак Halal. Сертификат на конкретный товар покажем в WhatsApp.</span></p></div>
+<div><h3><span class="k">Келіп көруге болады</span><span class="r">Можно прийти и посмотреть</span></h3><p><span class="k">Астана мен Алматыдағы дүкендерде кеңесшімен сөйлесіп, қаптаманы қолыңызға ұстап көріңіз.</span><span class="r">В магазинах Астаны и Алматы можно поговорить с консультантом и подержать упаковку в руках.</span></p></div>
+</div>
+
+</div></section>
+<section><div class="w">
+<h2><span class="k">Сатып алушылар не дейді</span><span class="r">Что говорят покупатели</span></h2>
+
+<div class="rev">
+<figure><blockquote><span class="k">Кеше тапсырыс бердім — бүгін Семейге жеткізіп берді, сыйлығымен.</span><span class="r">Вчера заказала — сегодня уже доставили в Семей, ещё и с подарками.</span></blockquote><figcaption>Асем, Семей, 2ГИС</figcaption></figure>
+<figure><blockquote><span class="k">Табиғи құрамды түрік өнімдері көп, бағасы да жақсы.</span><span class="r">Много турецкого с натуральным составом, и цены хорошие.</span></blockquote><figcaption>Malika, Алматы, 2ГИС</figcaption></figure>
+<figure><blockquote><span class="k">Сүйікті дүкенім. Кеңесші бәрін көрсетіп, түсіндіріп берді.</span><span class="r">Любимый магазин. Консультант всё показала и расписала.</span></blockquote><figcaption>nurr, Алматы, 2ГИС</figcaption></figure>
+</div>
+<p class="note"><span class="k">Пікірлер қысқартылып алынды.</span><span class="r">Отзывы приведены в сокращении.</span></p>
+<h2 style="margin-top:52px"><span class="k">Дүкендер</span><span class="r">Магазины</span></h2>
+<ul class="shops" id="shops"></ul>
+</div></section>
+<section style="padding-top:0"><div class="w">
+<h2 style="margin-bottom:12px"><span class="k">Жиі қойылатын сұрақтар</span><span class="r">Частые вопросы</span></h2>
+<details><summary><span class="k">Бұл дәрі ме?</span><span class="r">Это лекарство?</span></summary><p><span class="k">Жоқ, дәрілік зат емес. Ауырсаңыз, дәрігерге көрініңіз.</span><span class="r">Нет, это не лекарственное средство. Если вы или ребёнок болеете, обратитесь к врачу.</span></p></details>
+<details><summary><span class="k">Балаға неше жастан беруге болады?</span><span class="r">С какого возраста детям?</span></summary><p><span class="k">Жасы мен мөлшері әр өнімнің қаптамасында жазылған. Баланың жасын айтыңыз, менеджер сол қаптаманың фотосын жібереді.</span><span class="r">Возраст и порция указаны на упаковке каждого продукта. Скажите возраст ребёнка, и менеджер пришлёт фото нужной этикетки.</span></p></details>
+
+<details><summary><span class="k">Жүктімін немесе емізіп жүрмін, бола ма?</span><span class="r">Беременна или кормлю, можно?</span></summary><p><span class="k">Алдымен дәрігермен кеңесіңіз. Бізге жазсаңыз, дәрігерге көрсету үшін құрамын жібереміз.</span><span class="r">Сначала посоветуйтесь с врачом. Напишите нам, и мы пришлём состав, чтобы показать врачу.</span></p></details>
+<details><summary><span class="k">Ауылға жеткізесіздер ме?</span><span class="r">Доставите в село?</span></summary><p><span class="k">Иә, бүкіл Қазақстан бойынша Қазпоштамен, 1 500 ₸. Трек-нөмірді WhatsApp-қа жібереміз.</span><span class="r">Да, по всему Казахстану Казпочтой, 1 500 ₸. Трек-номер пришлём в WhatsApp.</span></p></details>
+
+</div></section>
+<section class="end"><div class="w">
+<h2><span class="k">Қайсысын алу керегін білмейсіз бе?</span><span class="r">Не знаете, что выбрать?</span></h2>
+<p><span class="k">Не керегін жазыңыз, бір-екі өнім ұсынамыз.</span><span class="r">Напишите, что вам нужно, и мы предложим один-два продукта.</span></p>
+<a class="btn sun" data-ask="end" rel="noopener" target="_blank"><span class="k">WhatsApp-қа жазу</span><span class="r">Написать в WhatsApp</span></a>
+</div></section>
+<footer><div class="w">
+<p><span class="k">Дәрілік зат емес. Беттегі ақпарат дәрігер кеңесін алмастырмайды. Қабылдау алдында нұсқаулықты оқыңыз.</span><span class="r">Не является лекарственным средством (дәрілік зат емес). Информация на странице не заменяет консультацию врача. Перед применением прочитайте инструкцию.</span></p>
+<p>© 2026 Vostok Shop KZ.</p>
+</div></footer>
+<div class="bar" id="bar"><div id="bartext"></div><a class="btn wa" data-order="" rel="noopener" target="_blank">WhatsApp</a></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
