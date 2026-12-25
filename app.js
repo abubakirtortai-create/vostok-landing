@@ -1,6 +1,7 @@
 (function(){
   const C=window.CFG, D=document.documentElement, $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-  const q=new URLSearchParams(location.search), cart={}; let city=null, cat='all';
+  const q=new URLSearchParams(location.search), cart={};
+  const br=(C.branches||{})[q.get('b')]; let city=br?br.city:null, cat='all';
   const money=n=>String(n).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+'\u00a0₸';
   const NAME='Vostok Shop';
   const T={
@@ -12,7 +13,7 @@
 
   /* метки рекламы попадают в конец сообщения WhatsApp */
   const ref=['utm_source','utm_campaign','utm_content'].map(k=>q.get(k)).filter(Boolean).map(s=>s.slice(0,60)).join(' / ');
-  const wa=m=>`https://wa.me/${C.wa[city||'astana']}?text=${encodeURIComponent(m+(ref?`\n\nref: ${ref}`:''))}`;
+  const wa=m=>`https://wa.me/${br&&(!city||city==='other'||city===br.city||!br.city)?br.wa:C.wa[city||'astana']}?text=${encodeURIComponent(m+(ref?`\n\nref: ${ref}`:''))}`;
 
   const px=(e,p)=>{if(window.fbq)window.fbq('track',e,p)};
   if(C.pixelId){

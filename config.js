@@ -2,7 +2,13 @@
 window.CFG = {
   wa: { astana:'77007722389', almaty:'77478403086', other:'77007722389' },
   post: 1500,
-  pixelId: '',              // ID Meta Pixel. Пусто = пиксель не грузится
+  pixelId: '1729309545477276',              // ID Meta Pixel. Пусто = пиксель не грузится
+  /* ?b=… в ссылке рекламы: заявка уходит на номер этого филиала */
+  branches: {
+    evrazia: {wa:'77713968865', city:'astana'},
+    tumar:   {wa:'77002506529', city:'astana'},
+    almaty:  {wa:'77478403086', city:'almaty'}
+  },
   products: [
     {id:'mg', cat:'sleep',      img:'nurelum-mg', price:12000, kk:['Магний 3X','Nurelum, 60 таблетка'], ru:['Магний 3X','Nurelum, 60 таблеток']},
     {id:'d3k2', cat:'kids',    img:'d3k2-drops', price:null,  kk:['D3 + K2 тамшы','Orzax, 30 мл'], ru:['Капли D3 + K2','Orzax, 30 мл']},
